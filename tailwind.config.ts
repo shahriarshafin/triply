@@ -62,6 +62,10 @@ const config = {
 				md: 'calc(var(--radius) - 2px)',
 				sm: 'calc(var(--radius) - 4px)',
 			},
+			backgroundImage: {
+				'hero-bg':
+					' linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/images/hero-bg.jpg)',
+			},
 			keyframes: {
 				'accordion-down': {
 					from: { height: '0' },
