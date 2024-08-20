@@ -64,7 +64,7 @@ const config = {
 			},
 			backgroundImage: {
 				'hero-bg':
-					' linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/images/hero-bg.jpg)',
+					' linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(/images/hero-bg.jpg)',
 			},
 			keyframes: {
 				'accordion-down': {

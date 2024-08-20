@@ -112,7 +112,7 @@ const pageComponents = [
 
 export default function Navbar() {
 	return (
-		<div className='w-full px-8 h-[130px] flex justify-center absolute'>
+		<div className='w-full px-8 h-[130px] flex justify-center absolute z-20'>
 			<div className='gap-6 flex justify-between items-center w-full max-w-[1290px]'>
 				<div className='flex items-center gap-16'>
 					<Link href='/' className='items-center space-x-2 lg:flex'>
@@ -130,12 +130,11 @@ export default function Navbar() {
 							<NavigationMenuItem>
 								<Link href='/docs' legacyBehavior passHref>
 									<NavigationMenuLink
-										className={
-											navigationMenuTriggerStyle() +
-											` !bg-transparent text-white text-base hover:text-[#db834e]`
-										}
+										className={`!bg-transparent text-white text-base hover:text-[#db834e]`}
 									>
-										<span className='text-base'>Home</span>
+										<span className='text-base hover:!text-[#db834e]'>
+											Home
+										</span>
 									</NavigationMenuLink>
 								</Link>
 							</NavigationMenuItem>
@@ -219,12 +218,11 @@ export default function Navbar() {
 							<NavigationMenuItem>
 								<Link href='/docs' legacyBehavior passHref>
 									<NavigationMenuLink
-										className={
-											navigationMenuTriggerStyle() +
-											` !bg-transparent text-white text-base hover:text-[#db834e]`
-										}
+										className={`!bg-transparent text-white text-base hover:text-[#db834e]`}
 									>
-										<span className='text-base'>Contact</span>
+										<span className='text-base hover:text-[#db834e]'>
+											Contact
+										</span>
 									</NavigationMenuLink>
 								</Link>
 							</NavigationMenuItem>

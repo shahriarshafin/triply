@@ -27,7 +27,7 @@ export default function Sidebar() {
 			<SheetTrigger asChild>
 				<Button
 					variant='outline'
-					className='bg-transparent hover:bg-transparent'
+					className='bg-transparent hover:bg-transparent p-4 '
 				>
 					<RiMenu3Line size={20} className='text-white' />
 				</Button>
