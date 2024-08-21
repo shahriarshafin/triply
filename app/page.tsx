@@ -1,3 +1,4 @@
+import Attractions from '@/components/sections/attractions';
 import FeaturedTrips from '@/components/sections/featured-trips';
 import Hero from '@/components/sections/hero';
 import HolidayPlan from '@/components/sections/holiday-plan';
@@ -9,6 +10,7 @@ export default function Home() {
 			<HolidayPlan />
 			<LovingTrips />
 			<FeaturedTrips />
+			<Attractions />
 			<div className='h-[990vh]'></div>
 		</main>
 	);
