@@ -19,7 +19,6 @@ export default function Home() {
 			<Testimonials />
 			<Blogs />
 			<Newsletter />
-			<div className='h-[990vh]'></div>
 		</main>
 	);
 }

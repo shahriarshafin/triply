@@ -68,6 +68,7 @@ const config = {
 				attractions:
 					'linear-gradient(90deg, #000000 0%, #00000000 68%), url(/images/tracking.jpg)',
 				testimonials: 'url(/images/top-man.jpg)',
+				footer: 'url(/images/footer-bg.png)',
 			},
 			keyframes: {
 				'accordion-down': {
