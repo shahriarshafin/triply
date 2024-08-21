@@ -84,7 +84,7 @@ const FeaturedTrips = () => {
 
 	return (
 		<section className={`bg-[#fff] pb-[80px] relative mx-auto w-full`}>
-			<div className='mb-5 text-center'>
+			<div className='mb-10 text-center'>
 				<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e] mb-5'>
 					Make it memorable
 				</p>
@@ -113,7 +113,7 @@ const FeaturedTrips = () => {
 							<div className='max-w-sm bg-white border border-gray-200 rounded-[20px] shadow relative group'>
 								<div className='overflow-hidden bg-[#db834e] rounded-[20px]'>
 									<Image
-										className='rounded-[20px] opacity-1 hover:opacity-45 transition-all ease-in group-hover:scale-110'
+										className='rounded-[20px] opacity-1 group-hover:opacity-45 transition-all ease-in group-hover:scale-110'
 										src={feat.image}
 										alt=''
 										width={820}
