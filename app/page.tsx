@@ -1,4 +1,5 @@
 import Attractions from '@/components/sections/attractions';
+import Blogs from '@/components/sections/blogs';
 import FeaturedTrips from '@/components/sections/featured-trips';
 import Hero from '@/components/sections/hero';
 import HolidayPlan from '@/components/sections/holiday-plan';
@@ -15,6 +16,7 @@ export default function Home() {
 			<Attractions />
 			<Trending />
 			<Testimonials />
+			<Blogs />
 			<div className='h-[990vh]'></div>
 		</main>
 	);
