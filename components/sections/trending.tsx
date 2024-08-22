@@ -1,14 +1,18 @@
 'use client';
+
 import Shell from '@/components/shell';
 import {
 	Carousel,
 	CarouselContent,
+	CarouselDots,
 	CarouselItem,
 	CarouselNext,
 	CarouselPrevious,
 } from '@/components/ui/carousel';
 import Autoplay from 'embla-carousel-autoplay';
+import { Slide } from 'react-awesome-reveal';
 
+import Subtitle from '@/components/subtitle';
 import Image from 'next/image';
 import { FaRegUser, FaStar } from 'react-icons/fa';
 
@@ -60,13 +64,13 @@ const Trending = () => {
 		<section className={`bg-[#fff] py-[80px] relative mx-auto w-full`}>
 			<Shell>
 				<div className='text-center -mb-6'>
-					<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e] mb-5'>
-						Hot right now
-					</p>
+					<Subtitle>Hot right now</Subtitle>
 
-					<h3 className='font-poppins leading-[50px] font-bold text-[32px] lg:text-[50px]'>
-						Top Trending
-					</h3>
+					<Slide direction='up'>
+						<h3 className='font-poppins mt-5 leading-[50px] font-bold text-[32px] lg:text-[50px]'>
+							Top Trending
+						</h3>
+					</Slide>
 				</div>
 
 				<Carousel
@@ -108,8 +112,7 @@ const Trending = () => {
 							</CarouselItem>
 						))}
 					</CarouselContent>
-					{/* <CarouselPrevious />
-				<CarouselNext /> */}
+					<CarouselDots className='flex justify-center mt-8 items-center' />
 				</Carousel>
 			</Shell>
 		</section>

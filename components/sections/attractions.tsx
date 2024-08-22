@@ -1,5 +1,9 @@
+'use client';
+
 import Shell from '@/components/shell';
+import Subtitle from '@/components/subtitle';
 import Image from 'next/image';
+import { Fade, Slide } from 'react-awesome-reveal';
 import { FaArrowRightLong } from 'react-icons/fa6';
 import { Button } from '../ui/button';
 
@@ -16,9 +20,14 @@ const Attractions = () => {
 			<Shell>
 				<div className='relative z-10 bg-attractions -mt-[250px] px-24 py-8 rounded-[20px] bg-center bg-cover w-full lg:min-h-[350px] min-h-[450px] flex flex-col lg:flex-row lg:justify-between items-center'>
 					<div className='mb-5'>
-						<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#ffde2e] mb-5'>
+						<Fade
+							className='font-thea font-normal lg:text-3xl text-[22px] text-[#ffde2e] mb-5'
+							delay={500}
+							cascade
+							damping={0.08}
+						>
 							Explore the best of
-						</p>
+						</Fade>
 
 						<h3 className='text-white font-poppins mb-5 leading-[50px] font-bold text-[32px] lg:text-[50px] max-w-full lg:max-w-[440px] text-left'>
 							Trekking Tour with Experts
@@ -39,13 +48,13 @@ const Attractions = () => {
 
 				<div className='grid grid-cols-1 lg:grid-cols-3 mt-20 gap-0 lg:gap-10'>
 					<div className='flex flex-col lg:block justify-center items-center space-y-6 mb-10'>
-						<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e]'>
-							Destination
-						</p>
+						<Subtitle>Destination</Subtitle>
 						<div className='max-w-full lg:max-w-[400px] text-center lg:text-left'>
-							<h3 className='font-poppins font-bold text-[32px] lg:text-[50px] '>
-								Top Attractions
-							</h3>{' '}
+							<Slide direction='up'>
+								<h3 className='font-poppins font-bold text-[32px] lg:text-[50px] '>
+									Top Attractions
+								</h3>
+							</Slide>
 							<p className='text-[#999999] text-base font-poppins font-normal'>
 								Book your trip when it is perfectly designed and customized,
 								just for you.

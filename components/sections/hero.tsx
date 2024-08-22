@@ -1,7 +1,9 @@
 'use client';
+
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import { useEffect } from 'react';
+import { Slide } from 'react-awesome-reveal';
 import { FaArrowRightLong } from 'react-icons/fa6';
 
 const Hero = () => {
@@ -37,9 +39,11 @@ const Hero = () => {
 		<section className='bg-hero-bg bg-black bg-center bg-cover w-full h-[calc(100vh+50px)] lg:h-[calc(100vh+380px)] pt-[210px] lg:pt-[150px] overflow-hidden'>
 			<div className='max-w-[1370px] mx-auto relative'>
 				<div id='parallax-1'>
-					<h1 className='text-white font-bold text-[45px] lg:text-[120px] mb-2 lg:mb-7'>
-						Unforgettable
-					</h1>
+					<Slide direction='left' triggerOnce={true}>
+						<h1 className='text-white font-bold text-[45px] lg:text-[120px] mb-2 lg:mb-7'>
+							Unforgettable
+						</h1>
+					</Slide>
 					<p className='font-thea font-normal text-4xl lg:text-6xl text-[#db834e] ml-[100px]'>
 						Travel
 					</p>
@@ -58,12 +62,16 @@ const Hero = () => {
 					/>
 				</div>
 
-				<h1
+				<div
 					id='parallax-2'
-					className='text-white font-bold text-[45px] lg:text-[120px] absolute right-[0px] lg:right-[170px] top-[110px] lg:top-[150px]'
+					className='absolute right-[0px] lg:right-[170px] top-[110px] lg:top-[150px]'
 				>
-					Experiences
-				</h1>
+					<Slide direction='right' triggerOnce={true}>
+						<h1 className='text-white font-bold text-[45px] lg:text-[120px]'>
+							Experiences
+						</h1>
+					</Slide>
+				</div>
 
 				<div className='w-[310px] right-[120px] absolute bottom-[-180px] hidden lg:block'>
 					<h3 className='text-xl font-medium text-white mb-5'>

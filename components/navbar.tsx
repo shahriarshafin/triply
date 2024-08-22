@@ -130,7 +130,7 @@ export default function Navbar() {
 							<NavigationMenuItem>
 								<Link href='#' legacyBehavior passHref>
 									<NavigationMenuLink
-										className={`!bg-transparent text-white text-base hover:text-[#db834e]`}
+										className={`!bg-transparent text-white text-base hover:text-[#db834e] focus:text-[#db834e]`}
 									>
 										<span className='text-base hover:!text-[#db834e]'>
 											Home
@@ -140,7 +140,7 @@ export default function Navbar() {
 							</NavigationMenuItem>
 
 							<NavigationMenuItem>
-								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e]'>
+								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e] focus:text-[#db834e]'>
 									Tour
 								</NavigationMenuTrigger>
 								<NavigationMenuContent>
@@ -159,7 +159,7 @@ export default function Navbar() {
 							</NavigationMenuItem>
 
 							<NavigationMenuItem>
-								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e]'>
+								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e] focus:text-[#db834e]'>
 									Destination
 								</NavigationMenuTrigger>
 								<NavigationMenuContent>
@@ -178,7 +178,7 @@ export default function Navbar() {
 							</NavigationMenuItem>
 
 							<NavigationMenuItem>
-								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e]'>
+								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e] focus:text-[#db834e]'>
 									Blog
 								</NavigationMenuTrigger>
 								<NavigationMenuContent>
@@ -197,7 +197,7 @@ export default function Navbar() {
 							</NavigationMenuItem>
 
 							<NavigationMenuItem>
-								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e]'>
+								<NavigationMenuTrigger className='!bg-transparent text-white text-base hover:text-[#db834e] focus:text-[#db834e]'>
 									Page
 								</NavigationMenuTrigger>
 								<NavigationMenuContent>
@@ -218,7 +218,7 @@ export default function Navbar() {
 							<NavigationMenuItem>
 								<Link href='#' legacyBehavior passHref>
 									<NavigationMenuLink
-										className={`!bg-transparent text-white text-base hover:text-[#db834e]`}
+										className={`!bg-transparent text-white text-base hover:text-[#db834e] focus:text-[#db834e]`}
 									>
 										<span className='text-base hover:text-[#db834e]'>
 											Contact

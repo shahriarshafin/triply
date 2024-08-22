@@ -1,6 +1,10 @@
+'use client';
+
 import Shell from '@/components/shell';
+import Subtitle from '@/components/subtitle';
 import { MapPin } from 'lucide-react';
 import Image from 'next/image';
+import { Slide } from 'react-awesome-reveal';
 import { FaRegUser, FaStar } from 'react-icons/fa';
 import { FaArrowRightLong } from 'react-icons/fa6';
 import { IoCalendarOutline } from 'react-icons/io5';
@@ -10,13 +14,13 @@ const Blogs = () => {
 		<section className={`bg-[#fff] py-[80px] relative mx-auto w-full`}>
 			<Shell>
 				<div className='mb-10 text-center'>
-					<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e] mb-5'>
-						Recent post
-					</p>
+					<Subtitle>Recent post</Subtitle>
 
-					<h3 className='font-poppins mb-5 leading-[50px] font-bold text-[32px] lg:text-[50px]'>
-						Latest Travel Guides
-					</h3>
+					<Slide direction='up'>
+						<h3 className='font-poppins my-5 leading-[50px] font-bold text-[32px] lg:text-[50px]'>
+							Latest Travel Guides
+						</h3>
+					</Slide>
 				</div>
 				<div className='grid grid-cols-1 lg:grid-cols-3 gap-6'>
 					{/* Blog Post 1 */}

@@ -1,6 +1,10 @@
+'use client';
+
 import Shell from '@/components/shell';
+import Subtitle from '@/components/subtitle';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
+import { Fade, Slide } from 'react-awesome-reveal';
 import { FaHiking, FaUniversity } from 'react-icons/fa';
 import {
 	FaArrowRightLong,
@@ -67,13 +71,14 @@ const HolidayPlan = () => {
 
 			<Shell>
 				<div className='mb-[60px] flex lg:block flex-col justify-center items-center'>
-					<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e]'>
-						Plan your trip
-					</p>
+					<Subtitle>Plan your trip</Subtitle>
 					<div className='flex flex-col lg:flex-row justify-between items-center lg:items-end'>
-						<h3 className='mb-3 lg:mb-0 font-poppins font-bold text-[32px] lg:text-[50px] max-w-full lg:max-w-[455px] text-center lg:text-left'>
-							Let us plan you a perfect Holiday
-						</h3>
+						<Slide direction='up'>
+							<h3 className='mb-3 lg:mb-0 font-poppins font-bold text-[32px] lg:text-[50px] max-w-full lg:max-w-[455px] text-center lg:text-left'>
+								Let us plan you a perfect Holiday
+							</h3>
+						</Slide>
+
 						<Button className='z-10 gap-3 bg-transparent border border-[#db834e] text-black hover:bg-[#db834e] hover:text-[white]'>
 							Explore Our Tours <FaArrowRightLong />
 						</Button>

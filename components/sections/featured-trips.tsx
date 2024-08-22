@@ -1,11 +1,14 @@
 'use client';
+
 import Autoplay from 'embla-carousel-autoplay';
 import { MapPin } from 'lucide-react';
 import Image from 'next/image';
+import { Slide } from 'react-awesome-reveal';
 import { FaRegUser, FaStar } from 'react-icons/fa';
 import { FaArrowRightLong } from 'react-icons/fa6';
 import { IoCalendarOutline } from 'react-icons/io5';
 
+import Subtitle from '@/components/subtitle';
 import {
 	Carousel,
 	CarouselContent,
@@ -85,13 +88,13 @@ const FeaturedTrips = () => {
 	return (
 		<section className={`bg-[#fff] pb-[80px] relative mx-auto w-full`}>
 			<div className='mb-10 text-center'>
-				<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e] mb-5'>
-					Make it memorable
-				</p>
+				<Subtitle>Make it memorable</Subtitle>
 
-				<h3 className='font-poppins mb-5 leading-[50px] font-bold text-[32px] lg:text-[50px]'>
-					Featured Trips
-				</h3>
+				<Slide direction='up'>
+					<h3 className='font-poppins my-5 leading-[50px] font-bold text-[32px] lg:text-[50px]'>
+						Featured Trips
+					</h3>
+				</Slide>
 			</div>
 
 			<Carousel

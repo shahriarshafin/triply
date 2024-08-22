@@ -1,4 +1,5 @@
 import Shell from '@/components/shell';
+import Subtitle from '@/components/subtitle';
 import Image from 'next/image';
 import { FaStar } from 'react-icons/fa';
 const Testimonials = () => {
@@ -9,9 +10,7 @@ const Testimonials = () => {
 			<Shell>
 				<div className='grid grid-cols-1 lg:grid-cols-3 '>
 					<div className='space-y-2 mb-3'>
-						<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e]'>
-							Testimonials
-						</p>
+						<Subtitle>Testimonials</Subtitle>
 
 						<h3 className='font-poppins leading-[50px] font-bold text-[32px] lg:text-[50px] max-w-full lg:max-w-[440px] text-left'>
 							What our Travelers are saying

@@ -1,6 +1,10 @@
+'use client';
+
 import Shell from '@/components/shell';
+import Subtitle from '@/components/subtitle';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
+import { Slide } from 'react-awesome-reveal';
 import { FaCity, FaRegMoneyBill1, FaWineGlassEmpty } from 'react-icons/fa6';
 import { PiHandArrowDownFill } from 'react-icons/pi';
 
@@ -19,13 +23,13 @@ const LovingTrips = () => {
 					</div>
 					<div className='col-span-2'>
 						<div className='mb-5'>
-							<p className='font-thea font-normal lg:text-3xl text-[22px] text-[#db834e] mb-5'>
-								Make it memorable
-							</p>
+							<Subtitle>Make it memorable</Subtitle>
 
-							<h3 className='font-poppins mb-5 leading-[50px] font-bold text-[32px] lg:text-[50px] max-w-full lg:max-w-[440px] text-left'>
-								We create the trips you love
-							</h3>
+							<Slide direction='up'>
+								<h3 className='font-poppins my-5 leading-[50px] font-bold text-[32px] lg:text-[50px] max-w-full lg:max-w-[440px] text-left'>
+									We create the trips you love
+								</h3>
+							</Slide>
 
 							<p className='text-[#666666] text-base font-poppins font-normal'>
 								We take the best of what we’ve learned over our 25 years of
