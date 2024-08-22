@@ -47,7 +47,7 @@ const Hero = () => {
 
 				<div
 					id='parallax-image'
-					className='z-10 absolute top-[30px] left-1/2 transform -translate-x-1/2'
+					className='z-10 absolute top-[30px] 2xl:top-[110px] left-1/2 transform -translate-x-1/2'
 				>
 					<Image
 						src='/images/hero-overlay.png'

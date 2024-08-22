@@ -1,4 +1,5 @@
 import Navbar from '@/components/navbar';
+import ScrollToTop from '@/components/scroll-to-top';
 import Footer from '@/components/sections/footer';
 import type { Metadata } from 'next';
 import { Poppins } from 'next/font/google';
@@ -26,6 +27,7 @@ export default function RootLayout({
 				<Navbar />
 				{children}
 				<Footer />
+				<ScrollToTop />
 			</body>
 		</html>
 	);
