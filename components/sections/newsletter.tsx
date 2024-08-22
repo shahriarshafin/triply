@@ -12,10 +12,11 @@ const Newsletter = () => {
 					<div className='flex rounded-md overflow-hidden w-full'>
 						<input
 							placeholder='Enter your email'
-							type='text'
+							type='email'
 							className='px-4  w-full rounded-md rounded-r-none'
+							required
 						/>
-						<button className='bg-[#db834e] text-white px-6 text-lg font-semibold py-4 rounded-r-md'>
+						<button className='bg-[#db834e] text-white px-6 text-sm font-semibold py-4 rounded-r-md'>
 							Subscribe
 						</button>
 					</div>

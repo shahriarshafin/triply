@@ -21,27 +21,27 @@ import Sidebar from './sidebar';
 const tourComponents = [
 	{
 		title: 'Destinations',
-		href: '/destinations',
+		href: '#',
 		description: 'Explore women-friendly destinations across the globe.',
 	},
 	{
 		title: 'Travel Guides',
-		href: '/guides',
+		href: '#',
 		description: 'Find guides for solo female travelers.',
 	},
 	{
 		title: 'Travel Tips',
-		href: '/tips',
+		href: '#',
 		description: 'Tips for safe and fun travels.',
 	},
 	{
 		title: 'Travel Stories',
-		href: '/stories',
+		href: '#',
 		description: 'Read inspiring travel stories.',
 	},
 	{
 		title: 'Travel Gear',
-		href: '/gear',
+		href: '#',
 		description: 'Essential gear recommendations',
 	},
 ];
@@ -49,17 +49,17 @@ const tourComponents = [
 const destinationComponents = [
 	{
 		title: 'Top Spots',
-		href: '/top-spots',
+		href: '#',
 		description: 'Explore our top picks for female-friendly destinations.',
 	},
 	{
 		title: 'Hidden Gems',
-		href: '/hidden-gems',
+		href: '#',
 		description: 'Discover lesser-known yet beautiful places.',
 	},
 	{
 		title: 'City Breaks',
-		href: '/city-breaks',
+		href: '#',
 		description: 'Perfect urban escapes for women.',
 	},
 ];
@@ -67,27 +67,27 @@ const destinationComponents = [
 const blogComponents = [
 	{
 		title: 'Community Stories',
-		href: '/stories',
+		href: '#',
 		description: 'Inspiring travel stories from women worldwide.',
 	},
 	{
 		title: 'Travel Gear',
-		href: '/gear',
+		href: '#',
 		description: 'Essential gear recommendations for female travelers.',
 	},
 	{
 		title: 'Wellness Retreats',
-		href: '/retreats',
+		href: '#',
 		description: 'Wellness retreats for relaxation and rejuvenation.',
 	},
 	{
 		title: 'Travel Tips',
-		href: '/tips',
+		href: '#',
 		description: 'Tips for safe and fun travels.',
 	},
 	{
 		title: 'Travel Guides',
-		href: '/guides',
+		href: '#',
 		description: 'Find guides',
 	},
 ];
@@ -95,17 +95,17 @@ const blogComponents = [
 const pageComponents = [
 	{
 		title: 'About Us',
-		href: '/about',
+		href: '#',
 		description: 'Learn more about our mission.',
 	},
 	{
 		title: 'FAQs',
-		href: '/faqs',
+		href: '#',
 		description: 'Frequently Asked Questions.',
 	},
 	{
 		title: 'Terms of Service',
-		href: '/terms',
+		href: '#',
 		description: 'Our terms and conditions.',
 	},
 ];
@@ -115,7 +115,7 @@ export default function Navbar() {
 		<div className='w-full px-8 h-[130px] flex justify-center absolute z-20'>
 			<div className='gap-6 flex justify-between items-center w-full max-w-[1290px]'>
 				<div className='flex items-center gap-16'>
-					<Link href='/' className='items-center space-x-2 lg:flex'>
+					<Link href='#' className='items-center space-x-2 lg:flex'>
 						<Image
 							src='/images/logo.svg'
 							width={130}
@@ -128,7 +128,7 @@ export default function Navbar() {
 					<NavigationMenu className='hidden lg:flex'>
 						<NavigationMenuList className='gap-6'>
 							<NavigationMenuItem>
-								<Link href='/docs' legacyBehavior passHref>
+								<Link href='#' legacyBehavior passHref>
 									<NavigationMenuLink
 										className={`!bg-transparent text-white text-base hover:text-[#db834e]`}
 									>
@@ -216,7 +216,7 @@ export default function Navbar() {
 							</NavigationMenuItem>
 
 							<NavigationMenuItem>
-								<Link href='/docs' legacyBehavior passHref>
+								<Link href='#' legacyBehavior passHref>
 									<NavigationMenuLink
 										className={`!bg-transparent text-white text-base hover:text-[#db834e]`}
 									>
